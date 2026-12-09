@@ -19560,8 +19560,8 @@
   },
   {
     "session": "23",
-    "question": "How many players total can be on a volleyball roster in indoor volleyball?",
-    "answer": "12-14 players",
+    "question": "Under international (FIVB) rules, what is the maximum roster size for an indoor volleyball team?",
+    "answer": "14 players (including up to 2 liberos)",
     "type": "challenge",
     "related_to": 978
   },
