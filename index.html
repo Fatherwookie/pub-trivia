@@ -337,7 +337,7 @@ async function init() {
     allQuestions = await res.json();
     populateSessions();
     const modeLabel = file === 'questions_plus.json' ? 'original + challenge questions' : 'questions';
-    document.getElementById('subtitle').textContent = `${allQuestions.length} ${modeLabel} across 26 sessions`;
+    document.getElementById('subtitle').textContent = `${allQuestions.length} ${modeLabel} across ${new Set(allQuestions.map(q => q.session)).size} sessions`;
     buildDeck('all');
   } catch(e) {
     document.getElementById('subtitle').textContent = `Error loading ${file}`;

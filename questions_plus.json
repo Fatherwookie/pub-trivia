@@ -24258,5 +24258,1985 @@
     "answer": "Jacob and Wilhelm",
     "type": "challenge",
     "related_to": 1212
+  },
+  {
+    "session": "30",
+    "question": "T/F: Olympic logo has 1 black ring",
+    "answer": "True",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What colors are the five Olympic rings?",
+    "answer": "Blue, yellow, black, green, and red",
+    "type": "challenge",
+    "related_to": 1213
+  },
+  {
+    "session": "30",
+    "question": "How many continents do the five Olympic rings represent?",
+    "answer": "5",
+    "type": "challenge",
+    "related_to": 1213
+  },
+  {
+    "session": "30",
+    "question": "Kilimanjaro is the highest peak on what continent?",
+    "answer": "Africa",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what country is Mount Kilimanjaro?",
+    "answer": "Tanzania",
+    "type": "challenge",
+    "related_to": 1214
+  },
+  {
+    "session": "30",
+    "question": "What is the tallest mountain in the world?",
+    "answer": "Mount Everest",
+    "type": "challenge",
+    "related_to": 1214
+  },
+  {
+    "session": "30",
+    "question": "Name of the only desert in Texas",
+    "answer": "Chihuahuan Desert",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Big Bend National Park sits along what river?",
+    "answer": "Rio Grande",
+    "type": "challenge",
+    "related_to": 1215
+  },
+  {
+    "session": "30",
+    "question": "The Chihuahuan Desert extends south into what country?",
+    "answer": "Mexico",
+    "type": "challenge",
+    "related_to": 1215
+  },
+  {
+    "session": "30",
+    "question": "Max # of dogs allowed in a greyhound race in the US?",
+    "answer": "8",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the fastest land animal?",
+    "answer": "Cheetah",
+    "type": "challenge",
+    "related_to": 1216
+  },
+  {
+    "session": "30",
+    "question": "About how fast can a greyhound run?",
+    "answer": "About 45 mph",
+    "type": "challenge",
+    "related_to": 1216
+  },
+  {
+    "session": "30",
+    "question": "A cow's stomach has how many compartments?",
+    "answer": "4",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Name the four compartments of a cow's stomach.",
+    "answer": "Rumen, reticulum, omasum, abomasum",
+    "type": "challenge",
+    "related_to": 1217
+  },
+  {
+    "session": "30",
+    "question": "What is the term for cud-chewing animals like cows?",
+    "answer": "Ruminants",
+    "type": "challenge",
+    "related_to": 1217
+  },
+  {
+    "session": "30",
+    "question": "What city is home to the New Texas Stock Exchange (TXSE)?",
+    "answer": "Dallas",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the largest stock exchange in the world?",
+    "answer": "New York Stock Exchange (NYSE)",
+    "type": "challenge",
+    "related_to": 1218
+  },
+  {
+    "session": "30",
+    "question": "The NYSE is located on what famous street?",
+    "answer": "Wall Street",
+    "type": "challenge",
+    "related_to": 1218
+  },
+  {
+    "session": "30",
+    "question": "Greek Gods lived atop which mountain?",
+    "answer": "Mount Olympus",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what country is Mount Olympus?",
+    "answer": "Greece",
+    "type": "challenge",
+    "related_to": 1219
+  },
+  {
+    "session": "30",
+    "question": "Who was king of the Greek gods?",
+    "answer": "Zeus",
+    "type": "challenge",
+    "related_to": 1219
+  },
+  {
+    "session": "30",
+    "question": "The Treaty of Paris ended what conflict?",
+    "answer": "The American Revolutionary War (1783)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what year was the Treaty of Paris signed ending the American Revolution?",
+    "answer": "1783",
+    "type": "challenge",
+    "related_to": 1220
+  },
+  {
+    "session": "30",
+    "question": "Which country did the US fight in the Revolutionary War?",
+    "answer": "Great Britain",
+    "type": "challenge",
+    "related_to": 1220
+  },
+  {
+    "session": "30",
+    "question": "First 4 words of the Gettysburg Address",
+    "answer": "Four score and seven",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what state is Gettysburg?",
+    "answer": "Pennsylvania",
+    "type": "challenge",
+    "related_to": 1221
+  },
+  {
+    "session": "30",
+    "question": "Which president delivered the Gettysburg Address?",
+    "answer": "Abraham Lincoln",
+    "type": "challenge",
+    "related_to": 1221
+  },
+  {
+    "session": "30",
+    "question": "SPJST halls were formed to promote the culture of what nationality?",
+    "answer": "Czech",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of the Czech Republic?",
+    "answer": "Prague",
+    "type": "challenge",
+    "related_to": 1222
+  },
+  {
+    "session": "30",
+    "question": "Czechoslovakia split in 1993 into the Czech Republic and what other country?",
+    "answer": "Slovakia",
+    "type": "challenge",
+    "related_to": 1222
+  },
+  {
+    "session": "30",
+    "question": "Which of the 7 Wonders of the Ancient World was in Iraq?",
+    "answer": "Hanging Gardens of Babylon",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "The Hanging Gardens were said to be in what ancient city?",
+    "answer": "Babylon",
+    "type": "challenge",
+    "related_to": 1223
+  },
+  {
+    "session": "30",
+    "question": "What is the only ancient wonder still standing?",
+    "answer": "Great Pyramid of Giza",
+    "type": "challenge",
+    "related_to": 1223
+  },
+  {
+    "session": "30",
+    "question": "Roald Amundsen was noted for exploration of the North or South Pole?",
+    "answer": "South Pole",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What country was Roald Amundsen from?",
+    "answer": "Norway",
+    "type": "challenge",
+    "related_to": 1224
+  },
+  {
+    "session": "30",
+    "question": "In what year did Amundsen reach the South Pole?",
+    "answer": "1911",
+    "type": "challenge",
+    "related_to": 1224
+  },
+  {
+    "session": "30",
+    "question": "Which came first: Iron Age or Bronze Age?",
+    "answer": "Bronze Age",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Bronze is an alloy of copper and what metal?",
+    "answer": "Tin",
+    "type": "challenge",
+    "related_to": 1225
+  },
+  {
+    "session": "30",
+    "question": "What age came before the Bronze Age?",
+    "answer": "Stone Age",
+    "type": "challenge",
+    "related_to": 1225
+  },
+  {
+    "session": "30",
+    "question": "What K word is the proper term for a group of kittens?",
+    "answer": "Kindle",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is a group of cats called?",
+    "answer": "A clowder",
+    "type": "challenge",
+    "related_to": 1226
+  },
+  {
+    "session": "30",
+    "question": "What is a group of crows called?",
+    "answer": "A murder",
+    "type": "challenge",
+    "related_to": 1226
+  },
+  {
+    "session": "30",
+    "question": "Hart and Hind refer to what animals?",
+    "answer": "Deer (hart = male, hind = female)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is a baby deer called?",
+    "answer": "Fawn",
+    "type": "challenge",
+    "related_to": 1227
+  },
+  {
+    "session": "30",
+    "question": "What is a male deer called?",
+    "answer": "Buck (or stag)",
+    "type": "challenge",
+    "related_to": 1227
+  },
+  {
+    "session": "30",
+    "question": "Who was the Greek God of the Sun?",
+    "answer": "Apollo",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who was Apollo's twin sister?",
+    "answer": "Artemis",
+    "type": "challenge",
+    "related_to": 1228
+  },
+  {
+    "session": "30",
+    "question": "Who was the Greek goddess of the moon?",
+    "answer": "Selene (also associated with Artemis)",
+    "type": "challenge",
+    "related_to": 1228
+  },
+  {
+    "session": "30",
+    "question": "What material comprises the inner core of a baseball?",
+    "answer": "Cork",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "How many red stitches are on a baseball?",
+    "answer": "108",
+    "type": "challenge",
+    "related_to": 1229
+  },
+  {
+    "session": "30",
+    "question": "What covers a baseball's wound yarn?",
+    "answer": "Cowhide",
+    "type": "challenge",
+    "related_to": 1229
+  },
+  {
+    "session": "30",
+    "question": "The Po is a major river in what country?",
+    "answer": "Italy",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome",
+    "type": "challenge",
+    "related_to": 1230
+  },
+  {
+    "session": "30",
+    "question": "The Po River flows into what sea?",
+    "answer": "Adriatic Sea",
+    "type": "challenge",
+    "related_to": 1230
+  },
+  {
+    "session": "30",
+    "question": "Zloty is the currency of what country?",
+    "answer": "Poland",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Poland?",
+    "answer": "Warsaw",
+    "type": "challenge",
+    "related_to": 1231
+  },
+  {
+    "session": "30",
+    "question": "What Polish astronomer proposed a sun-centered solar system?",
+    "answer": "Copernicus",
+    "type": "challenge",
+    "related_to": 1231
+  },
+  {
+    "session": "30",
+    "question": "What main ingredient is added to coffee and milk to make a mocha?",
+    "answer": "Chocolate",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Espresso with steamed milk and foam is called what?",
+    "answer": "Cappuccino",
+    "type": "challenge",
+    "related_to": 1232
+  },
+  {
+    "session": "30",
+    "question": "The coffee name 'mocha' comes from a port city in what country?",
+    "answer": "Yemen",
+    "type": "challenge",
+    "related_to": 1232
+  },
+  {
+    "session": "30",
+    "question": "Teddy Roosevelt became president when who was assassinated?",
+    "answer": "William McKinley",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Which president succeeded Teddy Roosevelt in 1909?",
+    "answer": "William Howard Taft",
+    "type": "challenge",
+    "related_to": 1233
+  },
+  {
+    "session": "30",
+    "question": "What was the nickname of Roosevelt's Spanish-American War cavalry?",
+    "answer": "Rough Riders",
+    "type": "challenge",
+    "related_to": 1233
+  },
+  {
+    "session": "30",
+    "question": "How many people are in Da Vinci's painting The Last Supper?",
+    "answer": "13",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what Italian city is The Last Supper painted?",
+    "answer": "Milan",
+    "type": "challenge",
+    "related_to": 1234
+  },
+  {
+    "session": "30",
+    "question": "Who betrayed Jesus at the Last Supper?",
+    "answer": "Judas Iscariot",
+    "type": "challenge",
+    "related_to": 1234
+  },
+  {
+    "session": "30",
+    "question": "What 2 colors make up the UN flag?",
+    "answer": "Blue and white",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what city is the United Nations headquartered?",
+    "answer": "New York City",
+    "type": "challenge",
+    "related_to": 1235
+  },
+  {
+    "session": "30",
+    "question": "About how many member states does the UN have?",
+    "answer": "193",
+    "type": "challenge",
+    "related_to": 1235
+  },
+  {
+    "session": "30",
+    "question": "What does a cooper create?",
+    "answer": "Barrels (casks)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What does a wheelwright make?",
+    "answer": "Wheels",
+    "type": "challenge",
+    "related_to": 1236
+  },
+  {
+    "session": "30",
+    "question": "What does a fletcher make?",
+    "answer": "Arrows",
+    "type": "challenge",
+    "related_to": 1236
+  },
+  {
+    "session": "30",
+    "question": "How many gallons in a US barrel of beer?",
+    "answer": "31 gallons",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "How many gallons are in a full-size beer keg?",
+    "answer": "15.5 gallons",
+    "type": "challenge",
+    "related_to": 1237
+  },
+  {
+    "session": "30",
+    "question": "How many fluid ounces are in a gallon?",
+    "answer": "128",
+    "type": "challenge",
+    "related_to": 1237
+  },
+  {
+    "session": "30",
+    "question": "What color is the cross on the Swedish flag?",
+    "answer": "Yellow (gold)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What color is the background of the Swedish flag?",
+    "answer": "Blue",
+    "type": "challenge",
+    "related_to": 1238
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Sweden?",
+    "answer": "Stockholm",
+    "type": "challenge",
+    "related_to": 1238
+  },
+  {
+    "session": "30",
+    "question": "What country is home to food giant Nestl\u00e9?",
+    "answer": "Switzerland",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Switzerland?",
+    "answer": "Bern",
+    "type": "challenge",
+    "related_to": 1239
+  },
+  {
+    "session": "30",
+    "question": "Name a famous Swiss chocolate brand.",
+    "answer": "Lindt or Toblerone",
+    "type": "challenge",
+    "related_to": 1239
+  },
+  {
+    "session": "30",
+    "question": "The ship known as Old Ironsides was made of: Walnut, Oak, Pine, or Elm?",
+    "answer": "Oak",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is Old Ironsides' official ship name?",
+    "answer": "USS Constitution",
+    "type": "challenge",
+    "related_to": 1240
+  },
+  {
+    "session": "30",
+    "question": "In what US city is Old Ironsides docked?",
+    "answer": "Boston",
+    "type": "challenge",
+    "related_to": 1240
+  },
+  {
+    "session": "30",
+    "question": "Bic entered the market first with: lighter, razor, or ballpoint pen?",
+    "answer": "Ballpoint pen (1950)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who invented the ballpoint pen?",
+    "answer": "L\u00e1szl\u00f3 B\u00edr\u00f3",
+    "type": "challenge",
+    "related_to": 1241
+  },
+  {
+    "session": "30",
+    "question": "Bic is a company from what country?",
+    "answer": "France",
+    "type": "challenge",
+    "related_to": 1241
+  },
+  {
+    "session": "30",
+    "question": "Brahma is the creator god in what religion?",
+    "answer": "Hinduism",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Name the other two gods of the Hindu trimurti besides Brahma.",
+    "answer": "Vishnu and Shiva",
+    "type": "challenge",
+    "related_to": 1242
+  },
+  {
+    "session": "30",
+    "question": "What river is considered sacred in Hinduism?",
+    "answer": "Ganges",
+    "type": "challenge",
+    "related_to": 1242
+  },
+  {
+    "session": "30",
+    "question": "Had a home named Eagle's Nest: Hitler, Eisenhower, Nixon, or Churchill?",
+    "answer": "Hitler",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what country is the Eagle's Nest (Kehlsteinhaus)?",
+    "answer": "Germany",
+    "type": "challenge",
+    "related_to": 1243
+  },
+  {
+    "session": "30",
+    "question": "The Eagle's Nest overlooks what Bavarian town?",
+    "answer": "Berchtesgaden",
+    "type": "challenge",
+    "related_to": 1243
+  },
+  {
+    "session": "30",
+    "question": "What bird is associated with Rime of the Ancient Mariner?",
+    "answer": "Albatross",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who wrote The Rime of the Ancient Mariner?",
+    "answer": "Samuel Taylor Coleridge",
+    "type": "challenge",
+    "related_to": 1244
+  },
+  {
+    "session": "30",
+    "question": "What does 'an albatross around your neck' mean?",
+    "answer": "A burden",
+    "type": "challenge",
+    "related_to": 1244
+  },
+  {
+    "session": "30",
+    "question": "Immediately before moving to Las Vegas, where was that NFL team (Raiders)?",
+    "answer": "Oakland",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "In what city do the Raiders play now?",
+    "answer": "Las Vegas",
+    "type": "challenge",
+    "related_to": 1245
+  },
+  {
+    "session": "30",
+    "question": "What is the Raiders' home stadium?",
+    "answer": "Allegiant Stadium",
+    "type": "challenge",
+    "related_to": 1245
+  },
+  {
+    "session": "30",
+    "question": "What major Italian city is most vulnerable to Mt. Vesuvius, 5 miles away?",
+    "answer": "Naples",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What city was buried by Vesuvius in AD 79?",
+    "answer": "Pompeii",
+    "type": "challenge",
+    "related_to": 1246
+  },
+  {
+    "session": "30",
+    "question": "Naples is in what Italian region?",
+    "answer": "Campania",
+    "type": "challenge",
+    "related_to": 1246
+  },
+  {
+    "session": "30",
+    "question": "Marianas Trench lies in what ocean?",
+    "answer": "Pacific Ocean",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the deepest point in the Marianas Trench?",
+    "answer": "Challenger Deep",
+    "type": "challenge",
+    "related_to": 1247
+  },
+  {
+    "session": "30",
+    "question": "What is the largest ocean?",
+    "answer": "Pacific Ocean",
+    "type": "challenge",
+    "related_to": 1247
+  },
+  {
+    "session": "30",
+    "question": "At #1 on the Hot 100 for over 1 year: Ella Langley's hit 'Choosin' ___'",
+    "answer": "Texas ('Choosin' Texas')",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Texas?",
+    "answer": "Austin",
+    "type": "challenge",
+    "related_to": 1248
+  },
+  {
+    "session": "30",
+    "question": "What is the Texas state flower?",
+    "answer": "Bluebonnet",
+    "type": "challenge",
+    "related_to": 1248
+  },
+  {
+    "session": "30",
+    "question": "What state is home to the Extraterrestrial Highway?",
+    "answer": "Nevada",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "The Extraterrestrial Highway passes near what secret Air Force base?",
+    "answer": "Area 51",
+    "type": "challenge",
+    "related_to": 1249
+  },
+  {
+    "session": "30",
+    "question": "What is the capital of Nevada?",
+    "answer": "Carson City",
+    "type": "challenge",
+    "related_to": 1249
+  },
+  {
+    "session": "30",
+    "question": "Legendary prize sought by the crew of the Argo",
+    "answer": "Golden Fleece",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who led the Argonauts?",
+    "answer": "Jason",
+    "type": "challenge",
+    "related_to": 1250
+  },
+  {
+    "session": "30",
+    "question": "The Golden Fleece came from what animal?",
+    "answer": "A ram",
+    "type": "challenge",
+    "related_to": 1250
+  },
+  {
+    "session": "30",
+    "question": "Nickname shared by British Troops in Ireland and a beer mix",
+    "answer": "Black and Tan",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "A black and tan mixes pale ale with what other beer?",
+    "answer": "Stout",
+    "type": "challenge",
+    "related_to": 1251
+  },
+  {
+    "session": "30",
+    "question": "Name a famous Irish stout.",
+    "answer": "Guinness",
+    "type": "challenge",
+    "related_to": 1251
+  },
+  {
+    "session": "30",
+    "question": "What is a Trilby: shawl, briefcase, hat, or raincoat?",
+    "answer": "Hat",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "The trilby hat is named for a novel by what author?",
+    "answer": "George du Maurier",
+    "type": "challenge",
+    "related_to": 1252
+  },
+  {
+    "session": "30",
+    "question": "What is the brimless soft cap associated with France?",
+    "answer": "Beret",
+    "type": "challenge",
+    "related_to": 1252
+  },
+  {
+    "session": "30",
+    "question": "Japanese automaker that made WWII fighters known as Zeros",
+    "answer": "Mitsubishi",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What shape is the Mitsubishi logo made of?",
+    "answer": "Three diamonds",
+    "type": "challenge",
+    "related_to": 1253
+  },
+  {
+    "session": "30",
+    "question": "What Japanese automaker makes the Prius?",
+    "answer": "Toyota",
+    "type": "challenge",
+    "related_to": 1253
+  },
+  {
+    "session": "30",
+    "question": "How many square inches in a square foot?",
+    "answer": "144",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "How many square feet are in a square yard?",
+    "answer": "9",
+    "type": "challenge",
+    "related_to": 1254
+  },
+  {
+    "session": "30",
+    "question": "How many inches are in a foot?",
+    "answer": "12",
+    "type": "challenge",
+    "related_to": 1254
+  },
+  {
+    "session": "30",
+    "question": "Movie other than Ben Hur and LOTR that has won 11 Oscars",
+    "answer": "Titanic",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who directed Titanic?",
+    "answer": "James Cameron",
+    "type": "challenge",
+    "related_to": 1255
+  },
+  {
+    "session": "30",
+    "question": "Who sang 'My Heart Will Go On' for Titanic?",
+    "answer": "Celine Dion",
+    "type": "challenge",
+    "related_to": 1255
+  },
+  {
+    "session": "30",
+    "question": "What is the first name of Indiana Jones?",
+    "answer": "Henry (Henry Walton Jones Jr.)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who plays Indiana Jones in the films?",
+    "answer": "Harrison Ford",
+    "type": "challenge",
+    "related_to": 1256
+  },
+  {
+    "session": "30",
+    "question": "Indiana Jones was named after what animal?",
+    "answer": "A dog (George Lucas's malamute)",
+    "type": "challenge",
+    "related_to": 1256
+  },
+  {
+    "session": "30",
+    "question": "How many continents are entirely in the Southern Hemisphere?",
+    "answer": "2 (Australia and Antarctica)",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "How many continents are there?",
+    "answer": "7",
+    "type": "challenge",
+    "related_to": 1257
+  },
+  {
+    "session": "30",
+    "question": "What is the largest continent?",
+    "answer": "Asia",
+    "type": "challenge",
+    "related_to": 1257
+  },
+  {
+    "session": "30",
+    "question": "Who is the only manufacturer who can use the name Jet Ski?",
+    "answer": "Kawasaki",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Kawasaki is from what country?",
+    "answer": "Japan",
+    "type": "challenge",
+    "related_to": 1258
+  },
+  {
+    "session": "30",
+    "question": "What is the generic term for a Jet Ski?",
+    "answer": "Personal watercraft",
+    "type": "challenge",
+    "related_to": 1258
+  },
+  {
+    "session": "30",
+    "question": "Seborrheic Dermatitis: Acne, Freckles, Dandruff, or Sunburn?",
+    "answer": "Dandruff",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Sunburn is caused by what kind of light?",
+    "answer": "Ultraviolet (UV)",
+    "type": "challenge",
+    "related_to": 1259
+  },
+  {
+    "session": "30",
+    "question": "What vitamin does skin make from sunlight?",
+    "answer": "Vitamin D",
+    "type": "challenge",
+    "related_to": 1259
+  },
+  {
+    "session": "30",
+    "question": "Elton John's 'Candle in the Wind' originally honored whom?",
+    "answer": "Marilyn Monroe",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "Who did Elton John rewrite 'Candle in the Wind' for in 1997?",
+    "answer": "Princess Diana",
+    "type": "challenge",
+    "related_to": 1260
+  },
+  {
+    "session": "30",
+    "question": "What was Marilyn Monroe's birth name?",
+    "answer": "Norma Jeane Mortenson",
+    "type": "challenge",
+    "related_to": 1260
+  },
+  {
+    "session": "30",
+    "question": "Highest possible bowling score without any strikes",
+    "answer": "190",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "What is a perfect score in bowling?",
+    "answer": "300",
+    "type": "challenge",
+    "related_to": 1261
+  },
+  {
+    "session": "30",
+    "question": "How many pins are in a bowling rack?",
+    "answer": "10",
+    "type": "challenge",
+    "related_to": 1261
+  },
+  {
+    "session": "30",
+    "question": "Age of Napoleon when he died",
+    "answer": "51",
+    "type": "original"
+  },
+  {
+    "session": "30",
+    "question": "On what island did Napoleon die?",
+    "answer": "Saint Helena",
+    "type": "challenge",
+    "related_to": 1262
+  },
+  {
+    "session": "30",
+    "question": "What 1815 battle ended Napoleon's rule?",
+    "answer": "Waterloo",
+    "type": "challenge",
+    "related_to": 1262
+  },
+  {
+    "session": "31",
+    "question": "Which of Snow White's dwarves had the longest name?",
+    "answer": "Bashful (7 letters)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "How many dwarfs are in Snow White?",
+    "answer": "7",
+    "type": "challenge",
+    "related_to": 1263
+  },
+  {
+    "session": "31",
+    "question": "Which Snow White dwarf never speaks?",
+    "answer": "Dopey",
+    "type": "challenge",
+    "related_to": 1263
+  },
+  {
+    "session": "31",
+    "question": "Is a salamander a reptile or amphibian?",
+    "answer": "Amphibian",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Which has no tail as an adult: a frog or a salamander?",
+    "answer": "Frog",
+    "type": "challenge",
+    "related_to": 1264
+  },
+  {
+    "session": "31",
+    "question": "What class of animals includes frogs, toads, and salamanders?",
+    "answer": "Amphibians",
+    "type": "challenge",
+    "related_to": 1264
+  },
+  {
+    "session": "31",
+    "question": "5 MPH or 5 knots per hour \u2014 which is faster?",
+    "answer": "5 knots (~5.75 mph)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "A knot equals one nautical mile per what?",
+    "answer": "Hour",
+    "type": "challenge",
+    "related_to": 1265
+  },
+  {
+    "session": "31",
+    "question": "About how many feet are in a nautical mile?",
+    "answer": "About 6,076",
+    "type": "challenge",
+    "related_to": 1265
+  },
+  {
+    "session": "31",
+    "question": "What letter of the alphabet is associated with the vitamin in sweet potatoes & carrots that gives good vision?",
+    "answer": "A (Vitamin A)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What vitamin is found in citrus fruit?",
+    "answer": "Vitamin C",
+    "type": "challenge",
+    "related_to": 1266
+  },
+  {
+    "session": "31",
+    "question": "What vitamin does skin make from sunlight?",
+    "answer": "Vitamin D",
+    "type": "challenge",
+    "related_to": 1266
+  },
+  {
+    "session": "31",
+    "question": "To create a tangelo, cross a tangerine with what fruit?",
+    "answer": "Grapefruit",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "A clementine is a type of what?",
+    "answer": "Mandarin orange",
+    "type": "challenge",
+    "related_to": 1267
+  },
+  {
+    "session": "31",
+    "question": "Navel oranges originated in what country?",
+    "answer": "Brazil",
+    "type": "challenge",
+    "related_to": 1267
+  },
+  {
+    "session": "31",
+    "question": "Best known petrified forest in US is in what state?",
+    "answer": "Arizona",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Petrified wood is wood that has turned into what?",
+    "answer": "Stone (mineral, usually quartz)",
+    "type": "challenge",
+    "related_to": 1268
+  },
+  {
+    "session": "31",
+    "question": "What is the capital of Arizona?",
+    "answer": "Phoenix",
+    "type": "challenge",
+    "related_to": 1268
+  },
+  {
+    "session": "31",
+    "question": "How many timeouts per half per NFL team in regulation play?",
+    "answer": "3",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "How many quarters are in an NFL game?",
+    "answer": "4",
+    "type": "challenge",
+    "related_to": 1269
+  },
+  {
+    "session": "31",
+    "question": "How many minutes is an NFL quarter?",
+    "answer": "15",
+    "type": "challenge",
+    "related_to": 1269
+  },
+  {
+    "session": "31",
+    "question": "What continent is home to the Anaconda?",
+    "answer": "South America",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Is an anaconda a constrictor or venomous?",
+    "answer": "Constrictor",
+    "type": "challenge",
+    "related_to": 1270
+  },
+  {
+    "session": "31",
+    "question": "What is the longest river in South America?",
+    "answer": "Amazon River",
+    "type": "challenge",
+    "related_to": 1270
+  },
+  {
+    "session": "31",
+    "question": "At 300 yds by 160 yds, what organized sport is played on the largest pitch?",
+    "answer": "Polo",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "How many players are on a polo team?",
+    "answer": "4",
+    "type": "challenge",
+    "related_to": 1271
+  },
+  {
+    "session": "31",
+    "question": "What animal do polo players ride?",
+    "answer": "Horse",
+    "type": "challenge",
+    "related_to": 1271
+  },
+  {
+    "session": "31",
+    "question": "Who was the first Playboy centerfold?",
+    "answer": "Marilyn Monroe",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who founded Playboy?",
+    "answer": "Hugh Hefner",
+    "type": "challenge",
+    "related_to": 1272
+  },
+  {
+    "session": "31",
+    "question": "In what year did the first Playboy issue come out?",
+    "answer": "1953",
+    "type": "challenge",
+    "related_to": 1272
+  },
+  {
+    "session": "31",
+    "question": "Japanese WWII battle cry 'Tora Tora Tora' refers to what animal?",
+    "answer": "Tiger",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "'Tora! Tora! Tora!' was the code for the attack on what?",
+    "answer": "Pearl Harbor",
+    "type": "challenge",
+    "related_to": 1273
+  },
+  {
+    "session": "31",
+    "question": "In what year was Pearl Harbor attacked?",
+    "answer": "1941",
+    "type": "challenge",
+    "related_to": 1273
+  },
+  {
+    "session": "31",
+    "question": "What country is home to Marrakesh?",
+    "answer": "Morocco",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the capital of Morocco?",
+    "answer": "Rabat",
+    "type": "challenge",
+    "related_to": 1274
+  },
+  {
+    "session": "31",
+    "question": "What mountain range runs through Morocco?",
+    "answer": "Atlas Mountains",
+    "type": "challenge",
+    "related_to": 1274
+  },
+  {
+    "session": "31",
+    "question": "More common name for Marsh Fever",
+    "answer": "Malaria",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What insect spreads malaria?",
+    "answer": "Mosquito (Anopheles)",
+    "type": "challenge",
+    "related_to": 1275
+  },
+  {
+    "session": "31",
+    "question": "What type of organism causes malaria?",
+    "answer": "A parasite (Plasmodium)",
+    "type": "challenge",
+    "related_to": 1275
+  },
+  {
+    "session": "31",
+    "question": "Limburger cheese was founded in Limburg in what modern day country?",
+    "answer": "Belgium",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the capital of Belgium?",
+    "answer": "Brussels",
+    "type": "challenge",
+    "related_to": 1276
+  },
+  {
+    "session": "31",
+    "question": "Belgium is famous for what sweet treat?",
+    "answer": "Chocolate",
+    "type": "challenge",
+    "related_to": 1276
+  },
+  {
+    "session": "31",
+    "question": "Letter of the alphabet associated with James Bond's weapons supplier",
+    "answer": "Q",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who plays Q in recent James Bond films?",
+    "answer": "Ben Whishaw",
+    "type": "challenge",
+    "related_to": 1277
+  },
+  {
+    "session": "31",
+    "question": "What is James Bond's code number?",
+    "answer": "007",
+    "type": "challenge",
+    "related_to": 1277
+  },
+  {
+    "session": "31",
+    "question": "What animal supplies us with lanolin?",
+    "answer": "Sheep",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is a baby sheep called?",
+    "answer": "Lamb",
+    "type": "challenge",
+    "related_to": 1278
+  },
+  {
+    "session": "31",
+    "question": "What is a group of sheep called?",
+    "answer": "Flock",
+    "type": "challenge",
+    "related_to": 1278
+  },
+  {
+    "session": "31",
+    "question": "What drug is named for the Greek God of Dreams?",
+    "answer": "Morphine (Morpheus)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who was the Greek god of sleep?",
+    "answer": "Hypnos",
+    "type": "challenge",
+    "related_to": 1279
+  },
+  {
+    "session": "31",
+    "question": "Morphine is derived from what plant?",
+    "answer": "Opium poppy",
+    "type": "challenge",
+    "related_to": 1279
+  },
+  {
+    "session": "31",
+    "question": "First serve in tennis comes from server's left or right side of court?",
+    "answer": "Right (deuce side)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is a score of zero called in tennis?",
+    "answer": "Love",
+    "type": "challenge",
+    "related_to": 1280
+  },
+  {
+    "session": "31",
+    "question": "How many points win a tennis game without deuce?",
+    "answer": "4",
+    "type": "challenge",
+    "related_to": 1280
+  },
+  {
+    "session": "31",
+    "question": "Tactile refers to what of the 5 senses?",
+    "answer": "Touch",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the sense of smell called?",
+    "answer": "Olfaction",
+    "type": "challenge",
+    "related_to": 1281
+  },
+  {
+    "session": "31",
+    "question": "Which sense is gustation?",
+    "answer": "Taste",
+    "type": "challenge",
+    "related_to": 1281
+  },
+  {
+    "session": "31",
+    "question": "Longest river in Africa",
+    "answer": "Nile",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "The Nile flows into what sea?",
+    "answer": "Mediterranean Sea",
+    "type": "challenge",
+    "related_to": 1282
+  },
+  {
+    "session": "31",
+    "question": "What is the capital of Egypt?",
+    "answer": "Cairo",
+    "type": "challenge",
+    "related_to": 1282
+  },
+  {
+    "session": "31",
+    "question": "Jazz legend Jelly Roll Morton is associated with what instrument?",
+    "answer": "Piano",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Jelly Roll Morton came from what city?",
+    "answer": "New Orleans",
+    "type": "challenge",
+    "related_to": 1283
+  },
+  {
+    "session": "31",
+    "question": "What jazz style originated in New Orleans?",
+    "answer": "Dixieland",
+    "type": "challenge",
+    "related_to": 1283
+  },
+  {
+    "session": "31",
+    "question": "Rounded to nearest billion, how many people on earth?",
+    "answer": "8 billion",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the most populous country?",
+    "answer": "India",
+    "type": "challenge",
+    "related_to": 1284
+  },
+  {
+    "session": "31",
+    "question": "What is the second most populous country?",
+    "answer": "China",
+    "type": "challenge",
+    "related_to": 1284
+  },
+  {
+    "session": "31",
+    "question": "Name any year Pancho Villa was alive",
+    "answer": "Any year from 1878 to 1923",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Pancho Villa was a general in what country's revolution?",
+    "answer": "Mexico",
+    "type": "challenge",
+    "related_to": 1285
+  },
+  {
+    "session": "31",
+    "question": "In what year did the Mexican Revolution begin?",
+    "answer": "1910",
+    "type": "challenge",
+    "related_to": 1285
+  },
+  {
+    "session": "31",
+    "question": "At 350 lbs, who was the heaviest US president?",
+    "answer": "William Howard Taft",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Which president did Taft succeed?",
+    "answer": "Theodore Roosevelt",
+    "type": "challenge",
+    "related_to": 1286
+  },
+  {
+    "session": "31",
+    "question": "Taft later served in what role on the Supreme Court?",
+    "answer": "Chief Justice",
+    "type": "challenge",
+    "related_to": 1286
+  },
+  {
+    "session": "31",
+    "question": "What element on the periodic table has the shortest name with 3 letters?",
+    "answer": "Tin (Sn)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the chemical symbol for tin?",
+    "answer": "Sn",
+    "type": "challenge",
+    "related_to": 1287
+  },
+  {
+    "session": "31",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au",
+    "type": "challenge",
+    "related_to": 1287
+  },
+  {
+    "session": "31",
+    "question": "In English, what word does the B in BMW stand for?",
+    "answer": "Bavarian",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What city is BMW headquartered in?",
+    "answer": "Munich",
+    "type": "challenge",
+    "related_to": 1288
+  },
+  {
+    "session": "31",
+    "question": "BMW is from what country?",
+    "answer": "Germany",
+    "type": "challenge",
+    "related_to": 1288
+  },
+  {
+    "session": "31",
+    "question": "Simile or Metaphor: 'The moon was a silver dollar'",
+    "answer": "Metaphor",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Does a simile use the words 'like' or 'as'?",
+    "answer": "Yes",
+    "type": "challenge",
+    "related_to": 1289
+  },
+  {
+    "session": "31",
+    "question": "'Time is money' is a simile or a metaphor?",
+    "answer": "Metaphor",
+    "type": "challenge",
+    "related_to": 1289
+  },
+  {
+    "session": "31",
+    "question": "Dactylion finger is: index, middle, thumb, ring, or pinkie?",
+    "answer": "Middle",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the medical term for the thumb?",
+    "answer": "Pollex",
+    "type": "challenge",
+    "related_to": 1290
+  },
+  {
+    "session": "31",
+    "question": "How many fingers are on a human hand, including the thumb?",
+    "answer": "5",
+    "type": "challenge",
+    "related_to": 1290
+  },
+  {
+    "session": "31",
+    "question": "Who was the first Black child in Peanuts?",
+    "answer": "Franklin",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who created Peanuts?",
+    "answer": "Charles Schulz",
+    "type": "challenge",
+    "related_to": 1291
+  },
+  {
+    "session": "31",
+    "question": "What is Charlie Brown's dog's name?",
+    "answer": "Snoopy",
+    "type": "challenge",
+    "related_to": 1291
+  },
+  {
+    "session": "31",
+    "question": "3-letter Latin word that translates to 'road or way'",
+    "answer": "Via",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What does the Latin phrase 'veni, vidi, vici' mean?",
+    "answer": "I came, I saw, I conquered",
+    "type": "challenge",
+    "related_to": 1292
+  },
+  {
+    "session": "31",
+    "question": "What does the abbreviation 'e.g.' stand for in Latin?",
+    "answer": "Exempli gratia (for example)",
+    "type": "challenge",
+    "related_to": 1292
+  },
+  {
+    "session": "31",
+    "question": "Who was the Greek God of the Sea?",
+    "answer": "Poseidon",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What was the Roman name for Poseidon?",
+    "answer": "Neptune",
+    "type": "challenge",
+    "related_to": 1293
+  },
+  {
+    "session": "31",
+    "question": "What weapon does Poseidon carry?",
+    "answer": "A trident",
+    "type": "challenge",
+    "related_to": 1293
+  },
+  {
+    "session": "31",
+    "question": "T/F: You would eat the epicarp of an orange",
+    "answer": "True (epicarp is the outer peel/zest)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "The epicarp, mesocarp, and which other layer make up a fruit's wall?",
+    "answer": "Endocarp",
+    "type": "challenge",
+    "related_to": 1294
+  },
+  {
+    "session": "31",
+    "question": "Which layer of an orange is the white pith?",
+    "answer": "Mesocarp",
+    "type": "challenge",
+    "related_to": 1294
+  },
+  {
+    "session": "31",
+    "question": "Commonly used 3-letter name for a group of whales",
+    "answer": "Pod",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is a group of lions called?",
+    "answer": "A pride",
+    "type": "challenge",
+    "related_to": 1295
+  },
+  {
+    "session": "31",
+    "question": "What is a group of geese called?",
+    "answer": "A gaggle",
+    "type": "challenge",
+    "related_to": 1295
+  },
+  {
+    "session": "31",
+    "question": "Letter of the alphabet associated with Ascorbic Acid",
+    "answer": "C (Vitamin C)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What disease is caused by vitamin C deficiency?",
+    "answer": "Scurvy",
+    "type": "challenge",
+    "related_to": 1296
+  },
+  {
+    "session": "31",
+    "question": "Which fruit were British sailors given to prevent scurvy?",
+    "answer": "Limes",
+    "type": "challenge",
+    "related_to": 1296
+  },
+  {
+    "session": "31",
+    "question": "What robot-like creature is named for the Greek word for Man?",
+    "answer": "Android",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is a female robot-like creature called?",
+    "answer": "Gynoid",
+    "type": "challenge",
+    "related_to": 1297
+  },
+  {
+    "session": "31",
+    "question": "What Czech writer coined the word 'robot'?",
+    "answer": "Karel \u010capek",
+    "type": "challenge",
+    "related_to": 1297
+  },
+  {
+    "session": "31",
+    "question": "'What hath God wrought' \u2014 first message sent by: radio, telephone, telegraph, or email?",
+    "answer": "Telegraph (Samuel Morse, 1844)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who invented Morse code?",
+    "answer": "Samuel Morse",
+    "type": "challenge",
+    "related_to": 1298
+  },
+  {
+    "session": "31",
+    "question": "In what year was the first telegraph message 'What hath God wrought' sent?",
+    "answer": "1844",
+    "type": "challenge",
+    "related_to": 1298
+  },
+  {
+    "session": "31",
+    "question": "Is a reindeer: elk or caribou?",
+    "answer": "Caribou",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Reindeer are native to what region?",
+    "answer": "Arctic and subarctic",
+    "type": "challenge",
+    "related_to": 1299
+  },
+  {
+    "session": "31",
+    "question": "What is a baby reindeer called?",
+    "answer": "Calf",
+    "type": "challenge",
+    "related_to": 1299
+  },
+  {
+    "session": "31",
+    "question": "Last name of President of US at beginning of WWI",
+    "answer": "Wilson",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Which president proposed the League of Nations?",
+    "answer": "Woodrow Wilson",
+    "type": "challenge",
+    "related_to": 1300
+  },
+  {
+    "session": "31",
+    "question": "In what year did the US enter WWI?",
+    "answer": "1917",
+    "type": "challenge",
+    "related_to": 1300
+  },
+  {
+    "session": "31",
+    "question": "Top-selling video game series of all time was Legend of ___",
+    "answer": "Zelda",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who is the princess in The Legend of Zelda?",
+    "answer": "Zelda",
+    "type": "challenge",
+    "related_to": 1301
+  },
+  {
+    "session": "31",
+    "question": "What company makes The Legend of Zelda?",
+    "answer": "Nintendo",
+    "type": "challenge",
+    "related_to": 1301
+  },
+  {
+    "session": "31",
+    "question": "What mythical figure killed the lion in the constellation Leo?",
+    "answer": "Hercules",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "How many labors did Hercules perform?",
+    "answer": "12",
+    "type": "challenge",
+    "related_to": 1302
+  },
+  {
+    "session": "31",
+    "question": "What was Hercules' Greek name?",
+    "answer": "Heracles",
+    "type": "challenge",
+    "related_to": 1302
+  },
+  {
+    "session": "31",
+    "question": "Is the UT Tower over or under 350 feet tall?",
+    "answer": "Under (307 feet)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What does UT stand for in UT Austin?",
+    "answer": "University of Texas",
+    "type": "challenge",
+    "related_to": 1303
+  },
+  {
+    "session": "31",
+    "question": "What is UT Austin's mascot?",
+    "answer": "Bevo (a longhorn)",
+    "type": "challenge",
+    "related_to": 1303
+  },
+  {
+    "session": "31",
+    "question": "Each show of Shark Tank consists of how many investor panelists?",
+    "answer": "5",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the UK version of Shark Tank called?",
+    "answer": "Dragons' Den",
+    "type": "challenge",
+    "related_to": 1304
+  },
+  {
+    "session": "31",
+    "question": "Which Shark is nicknamed 'Mr. Wonderful'?",
+    "answer": "Kevin O'Leary",
+    "type": "challenge",
+    "related_to": 1304
+  },
+  {
+    "session": "31",
+    "question": "What solid color flag tells NASCAR drivers to return to pit for required repairs?",
+    "answer": "Black",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What does a green flag mean in NASCAR?",
+    "answer": "Start or resume racing",
+    "type": "challenge",
+    "related_to": 1305
+  },
+  {
+    "session": "31",
+    "question": "What does a checkered flag mean in NASCAR?",
+    "answer": "The race is finished",
+    "type": "challenge",
+    "related_to": 1305
+  },
+  {
+    "session": "31",
+    "question": "How many games does an NFL team play in a regular season?",
+    "answer": "17",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "How many games are in an MLB regular season?",
+    "answer": "162",
+    "type": "challenge",
+    "related_to": 1306
+  },
+  {
+    "session": "31",
+    "question": "How many games are in an NBA regular season?",
+    "answer": "82",
+    "type": "challenge",
+    "related_to": 1306
+  },
+  {
+    "session": "31",
+    "question": "Common name for Sodium Bicarbonate",
+    "answer": "Baking soda",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What is the chemical formula of baking soda?",
+    "answer": "NaHCO3",
+    "type": "challenge",
+    "related_to": 1307
+  },
+  {
+    "session": "31",
+    "question": "Baking soda plus vinegar produces what gas?",
+    "answer": "Carbon dioxide",
+    "type": "challenge",
+    "related_to": 1307
+  },
+  {
+    "session": "31",
+    "question": "Futon is a word from: Japanese, Spanish, English, or Italian?",
+    "answer": "Japanese",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Karaoke is a word from what language?",
+    "answer": "Japanese",
+    "type": "challenge",
+    "related_to": 1308
+  },
+  {
+    "session": "31",
+    "question": "Tsunami is a word from what language?",
+    "answer": "Japanese",
+    "type": "challenge",
+    "related_to": 1308
+  },
+  {
+    "session": "31",
+    "question": "We learned from Ray Bradbury's novel that 451\u00b0 is the combustion point of: flesh, gold, or paper?",
+    "answer": "Paper (Fahrenheit 451)",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "Who wrote Fahrenheit 451?",
+    "answer": "Ray Bradbury",
+    "type": "challenge",
+    "related_to": 1309
+  },
+  {
+    "session": "31",
+    "question": "What do firemen burn in Fahrenheit 451?",
+    "answer": "Books",
+    "type": "challenge",
+    "related_to": 1309
+  },
+  {
+    "session": "31",
+    "question": "Translate 'Method of Operation' to Latin",
+    "answer": "Modus Operandi",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "What does 'carpe diem' mean?",
+    "answer": "Seize the day",
+    "type": "challenge",
+    "related_to": 1310
+  },
+  {
+    "session": "31",
+    "question": "What does 'ad hoc' mean?",
+    "answer": "For this purpose",
+    "type": "challenge",
+    "related_to": 1310
+  },
+  {
+    "session": "31",
+    "question": "Name 1 brother of Wyatt Earp attending the shoot-out at OK Corral",
+    "answer": "Virgil or Morgan",
+    "type": "original"
+  },
+  {
+    "session": "31",
+    "question": "In what Arizona town was the OK Corral?",
+    "answer": "Tombstone",
+    "type": "challenge",
+    "related_to": 1311
+  },
+  {
+    "session": "31",
+    "question": "What dentist was Wyatt Earp's friend at the OK Corral?",
+    "answer": "Doc Holliday",
+    "type": "challenge",
+    "related_to": 1311
   }
 ]
