@@ -3974,13 +3974,6 @@
   },
   {
     "session": "5",
-    "question": "How many arrows does a standard archery quiver hold?",
-    "answer": "Typically 12-24 arrows",
-    "type": "challenge",
-    "related_to": 198
-  },
-  {
-    "session": "5",
     "question": "What religious group founded Philadelphia?",
     "answer": "Quakers",
     "type": "original"
@@ -19342,7 +19335,7 @@
   {
     "session": "22",
     "question": "How many stars on the flag of China?",
-    "answer": "5",
+    "answer": "5 (People's Republic of China: one large, four small)",
     "type": "original"
   },
   {
