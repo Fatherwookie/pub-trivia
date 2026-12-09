@@ -367,7 +367,7 @@
   {
     "session": "2",
     "question": "Opera House in what city for Phantom of the Opera?",
-    "answer": "London"
+    "answer": "Paris (Palais Garnier)"
   },
   {
     "session": "2",
@@ -832,7 +832,7 @@
   {
     "session": "4",
     "question": "Opera House in what city for Phantom of the Opera?",
-    "answer": "London"
+    "answer": "Paris (Palais Garnier)"
   },
   {
     "session": "4",
@@ -1401,11 +1401,6 @@
   },
   {
     "session": "6",
-    "question": "Clothing that shares name with PEDAL?",
-    "answer": "Cycle"
-  },
-  {
-    "session": "6",
     "question": "Chess piece that can never move backwards?",
     "answer": "Pawn"
   },
@@ -1523,11 +1518,6 @@
     "session": "7",
     "question": "Landmark that has Green Monster?",
     "answer": "Fenway Park"
-  },
-  {
-    "session": "7",
-    "question": "Clothing that shares name with PEDAL?",
-    "answer": "Cycle"
   },
   {
     "session": "7",
