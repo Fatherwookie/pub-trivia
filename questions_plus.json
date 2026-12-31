@@ -26231,5 +26231,1505 @@
     "answer": "Doc Holliday",
     "type": "challenge",
     "related_to": 1311
+  },
+  {
+    "session": "32",
+    "question": "How many strings are on a typical bass guitar?",
+    "answer": "4",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many strings does a standard acoustic guitar have?",
+    "answer": "6",
+    "type": "challenge",
+    "related_to": 1312
+  },
+  {
+    "session": "32",
+    "question": "What are the open-string notes of a standard 4-string bass, lowest to highest?",
+    "answer": "E, A, D, G",
+    "type": "challenge",
+    "related_to": 1312
+  },
+  {
+    "session": "32",
+    "question": "Which is larger: an asteroid or a meteoroid?",
+    "answer": "Asteroid",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Which large main-belt asteroid is classified as a dwarf planet?",
+    "answer": "Ceres",
+    "type": "challenge",
+    "related_to": 1313
+  },
+  {
+    "session": "32",
+    "question": "What is a meteoroid called once it survives and lands on Earth's surface?",
+    "answer": "A meteorite",
+    "type": "challenge",
+    "related_to": 1313
+  },
+  {
+    "session": "32",
+    "question": "What is the dominant non-alcoholic juice in a pi\u00f1a colada?",
+    "answer": "Pineapple",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "'Pi\u00f1a colada' is Spanish for what?",
+    "answer": "Strained pineapple",
+    "type": "challenge",
+    "related_to": 1314
+  },
+  {
+    "session": "32",
+    "question": "What Caribbean island claims to have invented the pi\u00f1a colada?",
+    "answer": "Puerto Rico",
+    "type": "challenge",
+    "related_to": 1314
+  },
+  {
+    "session": "32",
+    "question": "Who has more chromosomes: Tarzan, Jane, or Cheetah?",
+    "answer": "Cheetah (a chimpanzee has 48; humans have 46)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many chromosomes do humans have?",
+    "answer": "46",
+    "type": "challenge",
+    "related_to": 1315
+  },
+  {
+    "session": "32",
+    "question": "Besides bonobos, which ape is humans' closest living relative?",
+    "answer": "Chimpanzee",
+    "type": "challenge",
+    "related_to": 1315
+  },
+  {
+    "session": "32",
+    "question": "Used in shuttle landings, what state is home to Edwards AFB?",
+    "answer": "California",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of California?",
+    "answer": "Sacramento",
+    "type": "challenge",
+    "related_to": 1316
+  },
+  {
+    "session": "32",
+    "question": "In what year did the first Space Shuttle landing at Edwards AFB take place (STS-1)?",
+    "answer": "1981",
+    "type": "challenge",
+    "related_to": 1316
+  },
+  {
+    "session": "32",
+    "question": "What is the official small mammal of Texas?",
+    "answer": "Armadillo (nine-banded)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the state large mammal of Texas?",
+    "answer": "Longhorn",
+    "type": "challenge",
+    "related_to": 1317
+  },
+  {
+    "session": "32",
+    "question": "'Armadillo' means what in Spanish?",
+    "answer": "Little armored one",
+    "type": "challenge",
+    "related_to": 1317
+  },
+  {
+    "session": "32",
+    "question": "Known for making baseball bats, jewelry, watches, dinnerware: Hillerich & Bradsby?",
+    "answer": "Baseball bats (Louisville Slugger)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "In what city is the Louisville Slugger Museum?",
+    "answer": "Louisville, Kentucky",
+    "type": "challenge",
+    "related_to": 1318
+  },
+  {
+    "session": "32",
+    "question": "Name one wood commonly used for MLB bats.",
+    "answer": "Ash, maple, or birch",
+    "type": "challenge",
+    "related_to": 1318
+  },
+  {
+    "session": "32",
+    "question": "How many times a week are numbers drawn for Lotto Texas?",
+    "answer": "2 (Wednesday and Saturday)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What national multi-state lottery game is drawn Monday, Wednesday, and Saturday?",
+    "answer": "Powerball",
+    "type": "challenge",
+    "related_to": 1319
+  },
+  {
+    "session": "32",
+    "question": "What is the minimum age to play the Texas Lottery?",
+    "answer": "18",
+    "type": "challenge",
+    "related_to": 1319
+  },
+  {
+    "session": "32",
+    "question": "What country is home to Lego?",
+    "answer": "Denmark",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of Denmark?",
+    "answer": "Copenhagen",
+    "type": "challenge",
+    "related_to": 1320
+  },
+  {
+    "session": "32",
+    "question": "Lego's name comes from the Danish phrase 'leg godt.' What does it mean?",
+    "answer": "Play well",
+    "type": "challenge",
+    "related_to": 1320
+  },
+  {
+    "session": "32",
+    "question": "Last name of the man credited with founding the Church of Scientology",
+    "answer": "Hubbard (L. Ron Hubbard)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What 1950 book by L. Ron Hubbard launched his movement?",
+    "answer": "Dianetics",
+    "type": "challenge",
+    "related_to": 1321
+  },
+  {
+    "session": "32",
+    "question": "In what genre did Hubbard write before founding Scientology?",
+    "answer": "Science fiction",
+    "type": "challenge",
+    "related_to": 1321
+  },
+  {
+    "session": "32",
+    "question": "Cinco de Mayo celebrates Mexico's victory over what country?",
+    "answer": "France",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What Mexican city was the site of the Battle of Puebla?",
+    "answer": "Puebla",
+    "type": "challenge",
+    "related_to": 1322
+  },
+  {
+    "session": "32",
+    "question": "In what year was the Battle of Puebla?",
+    "answer": "1862",
+    "type": "challenge",
+    "related_to": 1322
+  },
+  {
+    "session": "32",
+    "question": "Land mass: what is the largest New England state?",
+    "answer": "Maine",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Which New England state is the smallest by area?",
+    "answer": "Rhode Island",
+    "type": "challenge",
+    "related_to": 1323
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of Maine?",
+    "answer": "Augusta",
+    "type": "challenge",
+    "related_to": 1323
+  },
+  {
+    "session": "32",
+    "question": "T/F: An armadillo sometimes gives birth to duodecuplets",
+    "answer": "False (nine-banded armadillos have identical quadruplets)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many identical offspring does a nine-banded armadillo typically have per litter?",
+    "answer": "4",
+    "type": "challenge",
+    "related_to": 1324
+  },
+  {
+    "session": "32",
+    "question": "Which armadillo species can roll into a complete ball?",
+    "answer": "Three-banded armadillo",
+    "type": "challenge",
+    "related_to": 1324
+  },
+  {
+    "session": "32",
+    "question": "What US state is associated with the Aleutian Islands?",
+    "answer": "Alaska",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of Alaska?",
+    "answer": "Juneau",
+    "type": "challenge",
+    "related_to": 1325
+  },
+  {
+    "session": "32",
+    "question": "What ocean lies south of the Aleutian Islands?",
+    "answer": "Pacific Ocean",
+    "type": "challenge",
+    "related_to": 1325
+  },
+  {
+    "session": "32",
+    "question": "Last name of TV personality Dr. Phil",
+    "answer": "McGraw",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Which talk-show host launched Dr. Phil on national TV?",
+    "answer": "Oprah Winfrey",
+    "type": "challenge",
+    "related_to": 1326
+  },
+  {
+    "session": "32",
+    "question": "In what year did The Dr. Phil Show debut?",
+    "answer": "2002",
+    "type": "challenge",
+    "related_to": 1326
+  },
+  {
+    "session": "32",
+    "question": "Number of sides to a trapezium",
+    "answer": "4",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "In American English, what is a quadrilateral with exactly one pair of parallel sides called?",
+    "answer": "Trapezoid",
+    "type": "challenge",
+    "related_to": 1327
+  },
+  {
+    "session": "32",
+    "question": "How many sides does a pentagon have?",
+    "answer": "5",
+    "type": "challenge",
+    "related_to": 1327
+  },
+  {
+    "session": "32",
+    "question": "As a bowler looks down the alley, is the 10 pin on the left or right?",
+    "answer": "Right",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many pins are in a bowling setup?",
+    "answer": "10",
+    "type": "challenge",
+    "related_to": 1328
+  },
+  {
+    "session": "32",
+    "question": "In bowling, what is knocking down all ten pins with the first ball called?",
+    "answer": "A strike",
+    "type": "challenge",
+    "related_to": 1328
+  },
+  {
+    "session": "32",
+    "question": "Which of the 5 Great Lakes is closest to the sea?",
+    "answer": "Lake Ontario",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What river connects the Great Lakes to the Atlantic Ocean?",
+    "answer": "St. Lawrence River",
+    "type": "challenge",
+    "related_to": 1329
+  },
+  {
+    "session": "32",
+    "question": "Which Great Lake is entirely within the United States?",
+    "answer": "Lake Michigan",
+    "type": "challenge",
+    "related_to": 1329
+  },
+  {
+    "session": "32",
+    "question": "What martial arts name translates to 'gentle way'?",
+    "answer": "Judo",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What country did judo originate in?",
+    "answer": "Japan",
+    "type": "challenge",
+    "related_to": 1330
+  },
+  {
+    "session": "32",
+    "question": "What does 'karate' mean in Japanese?",
+    "answer": "Empty hand",
+    "type": "challenge",
+    "related_to": 1330
+  },
+  {
+    "session": "32",
+    "question": "What Boy Scout rank is just below Eagle?",
+    "answer": "Life",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the minimum number of merit badges needed to earn Eagle Scout?",
+    "answer": "21",
+    "type": "challenge",
+    "related_to": 1331
+  },
+  {
+    "session": "32",
+    "question": "In what year was the Boy Scouts of America founded?",
+    "answer": "1910",
+    "type": "challenge",
+    "related_to": 1331
+  },
+  {
+    "session": "32",
+    "question": "Is Texas bigger than France by land mass?",
+    "answer": "Yes",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the largest US state by area?",
+    "answer": "Alaska",
+    "type": "challenge",
+    "related_to": 1332
+  },
+  {
+    "session": "32",
+    "question": "What is the largest country in the world by area?",
+    "answer": "Russia",
+    "type": "challenge",
+    "related_to": 1332
+  },
+  {
+    "session": "32",
+    "question": "Nationality of Nostradamus",
+    "answer": "French",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is Nostradamus's best-known work of prophecies called?",
+    "answer": "Les Proph\u00e9ties",
+    "type": "challenge",
+    "related_to": 1333
+  },
+  {
+    "session": "32",
+    "question": "In what century did Nostradamus live?",
+    "answer": "16th century",
+    "type": "challenge",
+    "related_to": 1333
+  },
+  {
+    "session": "32",
+    "question": "In Western Christianity, Lent always begins on what day of the week?",
+    "answer": "Wednesday (Ash Wednesday)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "About how many days does Lent last, not counting Sundays?",
+    "answer": "40",
+    "type": "challenge",
+    "related_to": 1334
+  },
+  {
+    "session": "32",
+    "question": "What holiday does Lent lead up to?",
+    "answer": "Easter",
+    "type": "challenge",
+    "related_to": 1334
+  },
+  {
+    "session": "32",
+    "question": "In 'mortar and pestle,' which is the bowl-shaped object?",
+    "answer": "Mortar",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What Italian sauce of basil, pine nuts, and Parmesan is traditionally made in a mortar?",
+    "answer": "Pesto",
+    "type": "challenge",
+    "related_to": 1335
+  },
+  {
+    "session": "32",
+    "question": "What Mexican stone mortar and pestle is used to make guacamole?",
+    "answer": "Molcajete",
+    "type": "challenge",
+    "related_to": 1335
+  },
+  {
+    "session": "32",
+    "question": "What city is home to the Spanish Steps?",
+    "answer": "Rome",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What river flows through Rome?",
+    "answer": "Tiber",
+    "type": "challenge",
+    "related_to": 1336
+  },
+  {
+    "session": "32",
+    "question": "What city-state inside Rome is the smallest country in the world?",
+    "answer": "Vatican City",
+    "type": "challenge",
+    "related_to": 1336
+  },
+  {
+    "session": "32",
+    "question": "Geronimo was a proud member of what tribe?",
+    "answer": "Apache (Chiricahua Apache)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "In what year did Geronimo make his final surrender?",
+    "answer": "1886",
+    "type": "challenge",
+    "related_to": 1337
+  },
+  {
+    "session": "32",
+    "question": "In which two states was the Chiricahua Apache homeland?",
+    "answer": "Arizona and New Mexico",
+    "type": "challenge",
+    "related_to": 1337
+  },
+  {
+    "session": "32",
+    "question": "Which has more ridges around the edge: a dime or a quarter?",
+    "answer": "Quarter (119 vs 118)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many ridges are on a quarter?",
+    "answer": "119",
+    "type": "challenge",
+    "related_to": 1338
+  },
+  {
+    "session": "32",
+    "question": "Which president appears on the quarter?",
+    "answer": "George Washington",
+    "type": "challenge",
+    "related_to": 1338
+  },
+  {
+    "session": "32",
+    "question": "Krishna is a god in what religion?",
+    "answer": "Hinduism",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "In what Hindu epic does Krishna serve as Arjuna's charioteer?",
+    "answer": "The Mahabharata (Bhagavad Gita)",
+    "type": "challenge",
+    "related_to": 1339
+  },
+  {
+    "session": "32",
+    "question": "Krishna is an avatar of which Hindu god?",
+    "answer": "Vishnu",
+    "type": "challenge",
+    "related_to": 1339
+  },
+  {
+    "session": "32",
+    "question": "What is the official state insect of Texas?",
+    "answer": "Monarch butterfly",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Monarch butterflies winter in what country?",
+    "answer": "Mexico",
+    "type": "challenge",
+    "related_to": 1340
+  },
+  {
+    "session": "32",
+    "question": "What plant do monarch caterpillars eat?",
+    "answer": "Milkweed",
+    "type": "challenge",
+    "related_to": 1340
+  },
+  {
+    "session": "32",
+    "question": "Farther west: Virginia or West Virginia?",
+    "answer": "Virginia",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of West Virginia?",
+    "answer": "Charleston",
+    "type": "challenge",
+    "related_to": 1341
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of Virginia?",
+    "answer": "Richmond",
+    "type": "challenge",
+    "related_to": 1341
+  },
+  {
+    "session": "32",
+    "question": "Fleshy protrusion on a turkey's forehead: snood, waddle, beard, or trundle?",
+    "answer": "Snood",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the fleshy flap under a turkey's chin called?",
+    "answer": "Wattle",
+    "type": "challenge",
+    "related_to": 1342
+  },
+  {
+    "session": "32",
+    "question": "What is a male turkey called?",
+    "answer": "A tom (or gobbler)",
+    "type": "challenge",
+    "related_to": 1342
+  },
+  {
+    "session": "32",
+    "question": "Name one of the 2 planets that rotate in the opposite direction",
+    "answer": "Venus (the other is Uranus)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the hottest planet in our solar system?",
+    "answer": "Venus",
+    "type": "challenge",
+    "related_to": 1343
+  },
+  {
+    "session": "32",
+    "question": "Which planet has an axial tilt of about 98 degrees?",
+    "answer": "Uranus",
+    "type": "challenge",
+    "related_to": 1343
+  },
+  {
+    "session": "32",
+    "question": "A solidus is a: forward slash, exclamation point, pound sign, or semicolon?",
+    "answer": "Forward slash",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the # symbol commonly called in the US besides 'pound sign'?",
+    "answer": "Hash (or octothorpe)",
+    "type": "challenge",
+    "related_to": 1344
+  },
+  {
+    "session": "32",
+    "question": "What word does the ampersand (&) stand for?",
+    "answer": "And",
+    "type": "challenge",
+    "related_to": 1344
+  },
+  {
+    "session": "32",
+    "question": "A Long Island iced tea: vodka, gin, rum, and what other liquor?",
+    "answer": "Tequila",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Besides the four liquors, what orange liqueur goes in a Long Island iced tea?",
+    "answer": "Triple sec",
+    "type": "challenge",
+    "related_to": 1345
+  },
+  {
+    "session": "32",
+    "question": "What mixer tops a Long Island iced tea?",
+    "answer": "Cola",
+    "type": "challenge",
+    "related_to": 1345
+  },
+  {
+    "session": "32",
+    "question": "Who composed the William Tell Overture?",
+    "answer": "Rossini",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What 1950s western TV show used the William Tell Overture finale as its theme?",
+    "answer": "The Lone Ranger",
+    "type": "challenge",
+    "related_to": 1346
+  },
+  {
+    "session": "32",
+    "question": "Rossini wrote an opera titled 'The Barber of ___'?",
+    "answer": "Seville",
+    "type": "challenge",
+    "related_to": 1346
+  },
+  {
+    "session": "32",
+    "question": "Other than Texas, what state is mentioned in 'The Yellow Rose of Texas'?",
+    "answer": "Tennessee",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the capital of Tennessee?",
+    "answer": "Nashville",
+    "type": "challenge",
+    "related_to": 1347
+  },
+  {
+    "session": "32",
+    "question": "Which bandleader had a 1955 number-one hit with 'The Yellow Rose of Texas'?",
+    "answer": "Mitch Miller",
+    "type": "challenge",
+    "related_to": 1347
+  },
+  {
+    "session": "32",
+    "question": "Since 1997, what is the minimum legal age to buy tobacco in Texas?",
+    "answer": "21 (raised from 18 in 2019)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What 2019 federal law raised the national tobacco purchase age to 21?",
+    "answer": "Tobacco 21",
+    "type": "challenge",
+    "related_to": 1348
+  },
+  {
+    "session": "32",
+    "question": "What is the legal drinking age in the US?",
+    "answer": "21",
+    "type": "challenge",
+    "related_to": 1348
+  },
+  {
+    "session": "32",
+    "question": "In what month is Mother's Day in the US?",
+    "answer": "May",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Who founded Mother's Day in the US?",
+    "answer": "Anna Jarvis",
+    "type": "challenge",
+    "related_to": 1349
+  },
+  {
+    "session": "32",
+    "question": "Which president made Mother's Day a national holiday in 1914?",
+    "answer": "Woodrow Wilson",
+    "type": "challenge",
+    "related_to": 1349
+  },
+  {
+    "session": "32",
+    "question": "What sporting term shares a name with the dog in Oliver Twist?",
+    "answer": "Bullseye",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Who wrote Oliver Twist?",
+    "answer": "Charles Dickens",
+    "type": "challenge",
+    "related_to": 1350
+  },
+  {
+    "session": "32",
+    "question": "Who owns the dog Bull's-eye in Oliver Twist?",
+    "answer": "Bill Sikes",
+    "type": "challenge",
+    "related_to": 1350
+  },
+  {
+    "session": "32",
+    "question": "A character manipulated by the game is an NPC. What does it stand for?",
+    "answer": "Non-player character",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What does 'PvP' stand for in gaming?",
+    "answer": "Player versus player",
+    "type": "challenge",
+    "related_to": 1351
+  },
+  {
+    "session": "32",
+    "question": "What does 'XP' stand for in gaming?",
+    "answer": "Experience points",
+    "type": "challenge",
+    "related_to": 1351
+  },
+  {
+    "session": "32",
+    "question": "How many minutes are in 1 period of an NCAA men's basketball game?",
+    "answer": "20 (two halves)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "How many minutes are in an NBA quarter?",
+    "answer": "12",
+    "type": "challenge",
+    "related_to": 1352
+  },
+  {
+    "session": "32",
+    "question": "How long is a full men's college basketball game, in regulation minutes?",
+    "answer": "40",
+    "type": "challenge",
+    "related_to": 1352
+  },
+  {
+    "session": "32",
+    "question": "In what state is Pimlico race track?",
+    "answer": "Maryland",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What is the second leg of the Triple Crown?",
+    "answer": "Preakness Stakes",
+    "type": "challenge",
+    "related_to": 1353
+  },
+  {
+    "session": "32",
+    "question": "In what city is Pimlico located?",
+    "answer": "Baltimore",
+    "type": "challenge",
+    "related_to": 1353
+  },
+  {
+    "session": "32",
+    "question": "Which is weaker: neap tide or spring tide?",
+    "answer": "Neap tide",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What celestial body is the main cause of ocean tides?",
+    "answer": "The Moon",
+    "type": "challenge",
+    "related_to": 1354
+  },
+  {
+    "session": "32",
+    "question": "How many high tides do most coastal places get per day?",
+    "answer": "2",
+    "type": "challenge",
+    "related_to": 1354
+  },
+  {
+    "session": "32",
+    "question": "Astronauts returning from space are shorter, taller, or the same?",
+    "answer": "Same (they grow taller in orbit, then return to normal height)",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Which astronaut spent nearly a year aboard the ISS in 2015\u20132016?",
+    "answer": "Scott Kelly",
+    "type": "challenge",
+    "related_to": 1355
+  },
+  {
+    "session": "32",
+    "question": "What is the weightless state in orbit called?",
+    "answer": "Microgravity",
+    "type": "challenge",
+    "related_to": 1355
+  },
+  {
+    "session": "32",
+    "question": "What gulf is referred to in the conflict known as the Gulf War?",
+    "answer": "Persian Gulf",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "In what year did Iraq invade Kuwait, starting the Gulf War?",
+    "answer": "1990",
+    "type": "challenge",
+    "related_to": 1356
+  },
+  {
+    "session": "32",
+    "question": "What was the US-led operation to liberate Kuwait called?",
+    "answer": "Operation Desert Storm",
+    "type": "challenge",
+    "related_to": 1356
+  },
+  {
+    "session": "32",
+    "question": "Hutzpah (chutzpah) is Yiddish for: audacity, frugalness, fear, or generosity?",
+    "answer": "Audacity",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What Yiddish word means a clumsy person?",
+    "answer": "Klutz",
+    "type": "challenge",
+    "related_to": 1357
+  },
+  {
+    "session": "32",
+    "question": "What Yiddish word means to complain?",
+    "answer": "Kvetch",
+    "type": "challenge",
+    "related_to": 1357
+  },
+  {
+    "session": "32",
+    "question": "What major river runs through Vienna?",
+    "answer": "Danube",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Vienna is the capital of what country?",
+    "answer": "Austria",
+    "type": "challenge",
+    "related_to": 1358
+  },
+  {
+    "session": "32",
+    "question": "The Danube flows into what sea?",
+    "answer": "Black Sea",
+    "type": "challenge",
+    "related_to": 1358
+  },
+  {
+    "session": "32",
+    "question": "On the Mexican flag, what color is closest to the pole?",
+    "answer": "Green",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "What does the emblem in the center of the Mexican flag show?",
+    "answer": "An eagle on a cactus eating a snake",
+    "type": "challenge",
+    "related_to": 1359
+  },
+  {
+    "session": "32",
+    "question": "What Aztec city, now Mexico City, is tied to that flag's legend?",
+    "answer": "Tenochtitlan",
+    "type": "challenge",
+    "related_to": 1359
+  },
+  {
+    "session": "32",
+    "question": "In what city was CNN founded?",
+    "answer": "Atlanta",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Who founded CNN?",
+    "answer": "Ted Turner",
+    "type": "challenge",
+    "related_to": 1360
+  },
+  {
+    "session": "32",
+    "question": "In what year did CNN launch?",
+    "answer": "1980",
+    "type": "challenge",
+    "related_to": 1360
+  },
+  {
+    "session": "32",
+    "question": "On Southwest Airlines, to avoid an additional fee, what is the max weight of luggage?",
+    "answer": "50 lbs",
+    "type": "original"
+  },
+  {
+    "session": "32",
+    "question": "Southwest Airlines is headquartered in what Texas city?",
+    "answer": "Dallas",
+    "type": "challenge",
+    "related_to": 1361
+  },
+  {
+    "session": "32",
+    "question": "What type of aircraft does Southwest exclusively fly?",
+    "answer": "Boeing 737",
+    "type": "challenge",
+    "related_to": 1361
+  },
+  {
+    "session": "33",
+    "question": "What is the score of a perfect game of 10-pin bowling?",
+    "answer": "300",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the term for three strikes in a row in bowling?",
+    "answer": "A turkey",
+    "type": "challenge",
+    "related_to": 1362
+  },
+  {
+    "session": "33",
+    "question": "How many frames are in a game of bowling?",
+    "answer": "10",
+    "type": "challenge",
+    "related_to": 1362
+  },
+  {
+    "session": "33",
+    "question": "Who was the short-lived replacement for Donald Trump on The Apprentice?",
+    "answer": "Arnold Schwarzenegger",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "In what 1984 film did Schwarzenegger say 'I'll be back'?",
+    "answer": "The Terminator",
+    "type": "challenge",
+    "related_to": 1363
+  },
+  {
+    "session": "33",
+    "question": "Schwarzenegger served as governor of what state?",
+    "answer": "California",
+    "type": "challenge",
+    "related_to": 1363
+  },
+  {
+    "session": "33",
+    "question": "What city is home to Johnson Space Center?",
+    "answer": "Houston",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What Apollo mission's crew reported 'Houston, we've had a problem'?",
+    "answer": "Apollo 13",
+    "type": "challenge",
+    "related_to": 1364
+  },
+  {
+    "session": "33",
+    "question": "Johnson Space Center is named for which president?",
+    "answer": "Lyndon B. Johnson",
+    "type": "challenge",
+    "related_to": 1364
+  },
+  {
+    "session": "33",
+    "question": "In LED lighting, what word is represented by the D?",
+    "answer": "Diode (light-emitting diode)",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What does the 'E' in LED stand for?",
+    "answer": "Emitting",
+    "type": "challenge",
+    "related_to": 1365
+  },
+  {
+    "session": "33",
+    "question": "What color LED was the last invented, earning the 2014 Nobel Prize in Physics?",
+    "answer": "Blue",
+    "type": "challenge",
+    "related_to": 1365
+  },
+  {
+    "session": "33",
+    "question": "Which decade was the current First Lady of the US born in?",
+    "answer": "1970s (Melania Trump, born 1970)",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "In what country was Melania Trump born?",
+    "answer": "Slovenia",
+    "type": "challenge",
+    "related_to": 1366
+  },
+  {
+    "session": "33",
+    "question": "Who was the first First Lady born outside the United States?",
+    "answer": "Louisa Adams",
+    "type": "challenge",
+    "related_to": 1366
+  },
+  {
+    "session": "33",
+    "question": "In 2026, how many teams are in the NCAA Basketball D1 Tournament?",
+    "answer": "68",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the NCAA basketball tournament nicknamed?",
+    "answer": "March Madness",
+    "type": "challenge",
+    "related_to": 1367
+  },
+  {
+    "session": "33",
+    "question": "How many games are in the 'First Four'?",
+    "answer": "4",
+    "type": "challenge",
+    "related_to": 1367
+  },
+  {
+    "session": "33",
+    "question": "The Shawshank Redemption was from a book by what author?",
+    "answer": "Stephen King",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What 1999 Stephen King adaptation starring Tom Hanks is set on death row?",
+    "answer": "The Green Mile",
+    "type": "challenge",
+    "related_to": 1368
+  },
+  {
+    "session": "33",
+    "question": "What is the fictional Maine town in many King stories?",
+    "answer": "Castle Rock",
+    "type": "challenge",
+    "related_to": 1368
+  },
+  {
+    "session": "33",
+    "question": "What type of animal stomach is used to make haggis?",
+    "answer": "Sheep",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What country is haggis the national dish of?",
+    "answer": "Scotland",
+    "type": "challenge",
+    "related_to": 1369
+  },
+  {
+    "session": "33",
+    "question": "Who wrote 'Address to a Haggis'?",
+    "answer": "Robert Burns",
+    "type": "challenge",
+    "related_to": 1369
+  },
+  {
+    "session": "33",
+    "question": "Rainier and Bing are varieties of what fruit?",
+    "answer": "Cherries",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "Cherry blossoms in Washington, DC were a gift from what country?",
+    "answer": "Japan",
+    "type": "challenge",
+    "related_to": 1370
+  },
+  {
+    "session": "33",
+    "question": "What state grows the most sweet cherries?",
+    "answer": "Washington",
+    "type": "challenge",
+    "related_to": 1370
+  },
+  {
+    "session": "33",
+    "question": "Do more amphibians live in salt water or fresh water?",
+    "answer": "Fresh water",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the process by which a tadpole becomes a frog?",
+    "answer": "Metamorphosis",
+    "type": "challenge",
+    "related_to": 1371
+  },
+  {
+    "session": "33",
+    "question": "Besides lungs, most amphibians breathe partly through what organ?",
+    "answer": "Skin",
+    "type": "challenge",
+    "related_to": 1371
+  },
+  {
+    "session": "33",
+    "question": "Angostura Bitters was founded in 1830 in Angostura (now Ciudad Bol\u00edvar). What country?",
+    "answer": "Venezuela",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the capital of Venezuela?",
+    "answer": "Caracas",
+    "type": "challenge",
+    "related_to": 1372
+  },
+  {
+    "session": "33",
+    "question": "In what country is Angostura Bitters made today?",
+    "answer": "Trinidad and Tobago",
+    "type": "challenge",
+    "related_to": 1372
+  },
+  {
+    "session": "33",
+    "question": "What is the common name for a pubic wig?",
+    "answer": "Merkin",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the English word for a man's hairpiece?",
+    "answer": "Toupee",
+    "type": "challenge",
+    "related_to": 1373
+  },
+  {
+    "session": "33",
+    "question": "What was the powdered wig worn in 18th-century courts called?",
+    "answer": "Periwig",
+    "type": "challenge",
+    "related_to": 1373
+  },
+  {
+    "session": "33",
+    "question": "What country is home to Snow beer, the largest-selling beer in the world?",
+    "answer": "China",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the capital of China?",
+    "answer": "Beijing",
+    "type": "challenge",
+    "related_to": 1374
+  },
+  {
+    "session": "33",
+    "question": "Tsingtao beer is brewed in what Chinese city?",
+    "answer": "Qingdao",
+    "type": "challenge",
+    "related_to": 1374
+  },
+  {
+    "session": "33",
+    "question": "What gas comprises 78% of the air we breathe?",
+    "answer": "Nitrogen",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What gas makes up about 21% of air?",
+    "answer": "Oxygen",
+    "type": "challenge",
+    "related_to": 1375
+  },
+  {
+    "session": "33",
+    "question": "What noble gas makes up about 0.9% of air?",
+    "answer": "Argon",
+    "type": "challenge",
+    "related_to": 1375
+  },
+  {
+    "session": "33",
+    "question": "Frank Miller: musicals, comedy, poetry, or comics?",
+    "answer": "Comics",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What Frank Miller graphic novel became a 2006 film about Spartans?",
+    "answer": "300",
+    "type": "challenge",
+    "related_to": 1376
+  },
+  {
+    "session": "33",
+    "question": "What Frank Miller series is set in Basin City?",
+    "answer": "Sin City",
+    "type": "challenge",
+    "related_to": 1376
+  },
+  {
+    "session": "33",
+    "question": "In 1876, who said 'Mr. Watson, come here, I want to see you'?",
+    "answer": "Alexander Graham Bell",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "In what country was Alexander Graham Bell born?",
+    "answer": "Scotland",
+    "type": "challenge",
+    "related_to": 1377
+  },
+  {
+    "session": "33",
+    "question": "In what year was the telephone patented?",
+    "answer": "1876",
+    "type": "challenge",
+    "related_to": 1377
+  },
+  {
+    "session": "33",
+    "question": "What competition has participants called mushers?",
+    "answer": "Dog sled racing (e.g., the Iditarod)",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "Which Alaskan dog sled race covers about 1,000 miles?",
+    "answer": "The Iditarod",
+    "type": "challenge",
+    "related_to": 1378
+  },
+  {
+    "session": "33",
+    "question": "Name a dog breed closely associated with sled racing.",
+    "answer": "Siberian husky (or Alaskan malamute)",
+    "type": "challenge",
+    "related_to": 1378
+  },
+  {
+    "session": "33",
+    "question": "What is the legal age of sexual consent in Texas?",
+    "answer": "17",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is the legal drinking age in Texas?",
+    "answer": "21",
+    "type": "challenge",
+    "related_to": 1379
+  },
+  {
+    "session": "33",
+    "question": "What is the minimum age to vote in the US?",
+    "answer": "18",
+    "type": "challenge",
+    "related_to": 1379
+  },
+  {
+    "session": "33",
+    "question": "What is the proper name for the point at which 2 lines come together to form an angle?",
+    "answer": "Vertex",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What do you call two lines that never meet?",
+    "answer": "Parallel",
+    "type": "challenge",
+    "related_to": 1380
+  },
+  {
+    "session": "33",
+    "question": "What is a 90-degree angle called?",
+    "answer": "A right angle",
+    "type": "challenge",
+    "related_to": 1380
+  },
+  {
+    "session": "33",
+    "question": "Arriving in 2011, what was Amazon's first entry into the electronic tablet market?",
+    "answer": "Kindle Fire",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is Amazon's voice assistant called?",
+    "answer": "Alexa",
+    "type": "challenge",
+    "related_to": 1381
+  },
+  {
+    "session": "33",
+    "question": "Who founded Amazon?",
+    "answer": "Jeff Bezos",
+    "type": "challenge",
+    "related_to": 1381
+  },
+  {
+    "session": "33",
+    "question": "What US state borders a Great Lake and an ocean?",
+    "answer": "New York",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "Name one Great Lake that borders New York.",
+    "answer": "Lake Erie or Lake Ontario",
+    "type": "challenge",
+    "related_to": 1382
+  },
+  {
+    "session": "33",
+    "question": "What is the capital of New York State?",
+    "answer": "Albany",
+    "type": "challenge",
+    "related_to": 1382
+  },
+  {
+    "session": "33",
+    "question": "Who told his life story in 'Dreams from My Father'?",
+    "answer": "Barack Obama",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "Who wrote 'The Audacity of Hope'?",
+    "answer": "Barack Obama",
+    "type": "challenge",
+    "related_to": 1383
+  },
+  {
+    "session": "33",
+    "question": "In what state was Barack Obama born?",
+    "answer": "Hawaii",
+    "type": "challenge",
+    "related_to": 1383
+  },
+  {
+    "session": "33",
+    "question": "What US state is referred to as the 'Breadbasket of America'?",
+    "answer": "Kansas",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What is Kansas's nickname?",
+    "answer": "The Sunflower State",
+    "type": "challenge",
+    "related_to": 1384
+  },
+  {
+    "session": "33",
+    "question": "What is the capital of Kansas?",
+    "answer": "Topeka",
+    "type": "challenge",
+    "related_to": 1384
+  },
+  {
+    "session": "33",
+    "question": "What type of wood makes flying model planes?",
+    "answer": "Balsa",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "What aircraft did the Wright brothers fly in 1903?",
+    "answer": "The Wright Flyer",
+    "type": "challenge",
+    "related_to": 1385
+  },
+  {
+    "session": "33",
+    "question": "Balsa trees are native to what region?",
+    "answer": "Central and South America (notably Ecuador)",
+    "type": "challenge",
+    "related_to": 1385
+  },
+  {
+    "session": "33",
+    "question": "Facing your opponent, which chess piece is in the back row, right corner?",
+    "answer": "Rook",
+    "type": "original"
+  },
+  {
+    "session": "33",
+    "question": "How many squares are on a chessboard?",
+    "answer": "64",
+    "type": "challenge",
+    "related_to": 1386
+  },
+  {
+    "session": "33",
+    "question": "Which chess piece moves in an L-shape?",
+    "answer": "Knight",
+    "type": "challenge",
+    "related_to": 1386
   }
 ]
